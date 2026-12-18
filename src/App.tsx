@@ -8,6 +8,9 @@ import Overview from './pages/Overview'
 import Transactions from './pages/Transactions'
 import Reconciliation from './pages/Reconciliation'
 import SettlementIntelligence from './pages/SettlementIntelligence'
+import AIInvestigation from './pages/AIInvestigation'
+import CaseManagement from './pages/CaseManagement'
+import AIAssistant from './pages/AIAssistant'
 
 const nav = [
   { name: 'Overview', path: '/', icon: LayoutDashboard },
@@ -90,7 +93,10 @@ export default function App() {
             <Route path="/" element={<Overview />} />
             <Route path="/transactions" element={<Transactions />} />
             <Route path="/reconciliation" element={<Reconciliation />} />
+            <Route path="/investigation" element={<AIInvestigation />} />
             <Route path="/settlement-intelligence" element={<SettlementIntelligence />} />
+            <Route path="/cases" element={<CaseManagement />} />
+            <Route path="/assistant" element={<AIAssistant />} />
             <Route path="*" element={<Overview />} />
           </Routes>
         </main>
